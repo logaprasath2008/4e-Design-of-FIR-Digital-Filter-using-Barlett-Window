@@ -68,7 +68,8 @@ title('Frequency Response of FIR LPF using Bartlett Window');
 
 # OUTPUT: 
 
-![Uploading image.png…]()
+<img width="1267" height="722" alt="image" src="https://github.com/user-attachments/assets/cf535bcc-8716-42e8-afe3-91e3166a2744" />
+
 
 
 # RESULT: 
